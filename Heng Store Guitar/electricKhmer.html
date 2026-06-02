@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+   <link rel="Icon" href="Heng.png">
+  <title>Guitar Store</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #ffffff;
+      color: #333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .Electric{
+      color: #1d4ed8;
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #2563eb;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #2563eb;
+    }
+    .Guitar button{
+      padding: 14px 28px;
+      border: none;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .Guitar button:hover{
+      background: #1d4ed8;
+    }
+    .products {
+      padding: 80px 8%;
+      text-align: center;
+    }
+    .products h2 {
+      font-size: 40px;
+      margin-bottom: 50px;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 30px;
+    }
+    .Guitar {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .Guitar:hover {
+      transform: translateY(-8px);
+    }
+    .Guitar img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .Guitar h3 {
+      margin: 15px 0 10px;
+    }
+    .Guitar p {
+      margin-bottom: 15px;
+      color: #2563eb;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">HengShop</div>
+    <nav>
+      <a href="indexKhmer.html" class="Home" style="font-family: Khmer OS Siemreap;">ទំព័រដើម</a>
+      <a href="productKhmer.html"  class="Product" style="font-family: Khmer OS Siemreap;">ទំនិញទាំងអស់</a>
+      <a href="StrumpKhmer.html" class="Strump" style="font-family: Khmer OS Siemreap;">ហ្គីតាស្ត្រាំ</a>
+      <a href="electricKhmer.html" class="Electric" style="font-family: Khmer OS Siemreap;">ហ្គីតាអគ្គិសនី</a>
+      <a href="AccessorieKh.html" class="Accessorie" style="font-family: Khmer OS Siemreap;">គ្រឿងសម្ភារៈហ្គីតា</a>
+      <a href="ContactKhmer.html" style="font-family: Khmer OS Siemreap;">ទំនាក់ទំនង</a>
+      <a href="indexKhmer.html"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Flag_of_Cambodia.svg" alt="" width="30"></a>
+      <a href="electricEnglish.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/3840px-Flag_of_the_United_States_%28Pantone%29.svg.png" alt="" width="34"></a>
+    </nav>
+    </nav>
+  </header>
+  <section class="products">
+    <h2 style="font-family: Khmer OS Siemreap;">ហ្គីតាអគ្គិសនី</h2>
+    <div class="product-grid">
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L18249000011000-00-264x264.jpg" alt="Shoes">
+        <h3 style="font-family: Khmer OS Siemreap;">ភីអារ៉េស ចន ម៉ាយ័រ</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/J37216000001000-00-264x264.jpg" alt="Watch">
+        <h3 style="font-family: Khmer OS Siemreap;">មីតឆែល MM100 មីនី</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L92188000003000-00-264x264.jpg" alt="Phone">
+        <h3 style="font-family: Khmer OS Siemreap;">ភីអារ៉េស SE ស៊ីលវើរ</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L99916000001000-00-264x264.jpg" alt="Shoes">
+        <h3 style="font-family: Khmer OS Siemreap;">ស្ក្វាយអឺ សូនិក</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L37459000003000-00-264x264.jpg" alt="Watch">
+        <h3 style="font-family: Khmer OS Siemreap;">ជែកសុន ឌីងគី</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L99888000001000-00-264x264.jpg" alt="Phone">
+        <h3 style="font-family: Khmer OS Siemreap;">ស្ក្វាយអឺ សូនិក</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M15190000002000-00-264x264.jpg" alt="Shoes">
+        <h3 style="font-family: Khmer OS Siemreap;">ស្ក្វាយអឺ x ហេឡូ ឃីធី</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M07739000001000-00-264x264.jpg" alt="Watch">
+        <h3 style="font-family: Khmer OS Siemreap;">ជែកសុន JS ស៊េរី</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M21889000004000-00-264x264.jpg" alt="Phone">
+        <h3 style="font-family: Khmer OS Siemreap;">ភីអារ៉េស SE ស៊ីលវើរ</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M14329000003000-00-264x264.jpg" alt="Shoes">
+        <h3 style="font-family: Khmer OS Siemreap;">អេពីហ្វូន ឡេស ប៉ូល</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M13642000001000-00-264x264.jpg" alt="Watch">
+        <h3 style="font-family: Khmer OS Siemreap;">អេពីហ្វូន SG ទ្រីប្យូត</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L73032000001000-00-264x264.jpg" alt="Phone">
+        <h3 style="font-family: Khmer OS Siemreap;">ហ្វេនឌ័រ ផ្លេយ័រ II</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M11734000001000-00-264x264.jpg" alt="Shoes">
+        <h3 style="font-family: Khmer OS Siemreap;">អ៊ីបានេស GRGR120EX</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M19646000004000-00-264x264.jpg" alt="Watch">
+        <h3 style="font-family: Khmer OS Siemreap;">អេពីហ្វូន ឡេស</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/J20752000001000-00-264x264.jpg" alt="Phone">
+        <h3 style="font-family: Khmer OS Siemreap;">អ៊ីបានេស JEMJR</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+    </div>
+    <footer>
+      <br><br>
+      <hr><br>
+      <p align="left">Copyright by @kimLiheng</p>
+      <p align="left">Email: KimLiheng95@gmail.com</p>
+      <p align="left">Address Phnom Penh</p>
+    </footer>
+  </section>
+</body>
+</html>

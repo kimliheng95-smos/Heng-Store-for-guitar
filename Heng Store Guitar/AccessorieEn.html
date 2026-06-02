@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+   <link rel="Icon" href="Heng.png">
+  <title>Guitar Store</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #ffffff;
+      color: #333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .Accessorie{
+      color: #1d4ed8;
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #2563eb;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #2563eb;
+    }
+    .Guitar button{
+      padding: 14px 28px;
+      border: none;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .Guitar button:hover{
+      background: #1d4ed8;
+    }
+    .products {
+      padding: 80px 8%;
+      text-align: center;
+    }
+    .products h2 {
+      font-size: 40px;
+      margin-bottom: 50px;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 30px;
+    }
+    .Guitar {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .Guitar:hover {
+      transform: translateY(-8px);
+    }
+    .Guitar img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .Guitar h3 {
+      margin: 15px 0 10px;
+    }
+    .Guitar p {
+      margin-bottom: 15px;
+      color: #2563eb;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">HengShop</div>
+    <nav>
+      <a href="indexEnglish.html"  class="Home">Home</a>
+      <a href="product.html" class="product">All Products</a>
+      <a href="StrumpEN.html" class="Strump">Strump Guitar</a>
+      <a href="electricEnglish.html" class="Electric">Electric Guitar</a>
+      <a href="AccessorieEn.html" class="Accessorie">Assessorie Guitar</a>
+      <a href="ContactEN.html" class="Contact">Contact</a>
+      <a href="AccessorieKh.html"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Flag_of_Cambodia.svg" alt="" width="30"></a>
+      <a href="indexEnglish.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/3840px-Flag_of_the_United_States_%28Pantone%29.svg.png" alt="" width="34"></a>
+    </nav>
+    </nav>
+  </header>
+  <section class="products">
+    <h2>Guitar Accessorie</h2>
+    <p align="left" style="font-size: 40px;"><b>Guitar String</b></p><br>
+    <hr><br>
+    <div class="product-grid">
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100622000000000-00-264x264.jpg" alt="Shoes">
+        <h3>Martin Special 000-X2E</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100621000000000-00-264x264.jpg" alt="Watch">
+        <h3>Fender FA-135CE</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/H71091000000000-00-264x264.jpg" alt="Phone">
+        <h3>Yamaha F335</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100704000000000-00-264x264.jpg" alt="Shoes">
+        <h3>Taylor 14ce Grand</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/101107000000000-00-264x264.jpg" alt="Watch">
+        <h3>Martin D-28 Standard</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100615000000000-00-264x264.jpg" alt="Phone">
+        <h3>Taylor 814ce V-Class Grand</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100625000000000-00-264x264.jpg" alt="Shoes">
+        <h3>Yamaha FG800J Solid Spruce</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100625000000000-00-264x264.jpg" alt="Watch">
+        <h3>Taylor 214ce DLX Sunset</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100871000000000-00-264x264.jpg" alt="Phone">
+        <h3>Washburn J40SCE Heritage</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/101571000000000-00-264x264.jpg" alt="Shoes">
+        <h3>Gibson J-45 Studio Walnut</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/J04931000000000-00-264x264.jpg" alt="Watch">
+        <h3>Yamaha FG830</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100623000000000-00-264x264.jpg" alt="Phone">
+        <h3>Yamaha 2025 F335</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/100216000000000-00-264x264.jpg" alt="Shoes">
+        <h3>Yamaha FS800J</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L94261000000000-00-264x264.jpg" alt="Watch">
+        <h3>Guild F-2512E Deluxe</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/101117000000000-00-264x264.jpg" alt="Phone">
+        <h3>Yamaha FSX800C Small-</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+    </div>
+    <br><br>
+     <p align="left" style="font-size: 40px;"><b>Capo guitar</b></p><br>
+     <hr><br>
+    <div class="product-grid">
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L56933000001000-00-264x264.jpg" alt="Shoes">
+        <h3>Martin Special 000-X2E</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/361600000001000-00-264x264.jpg" alt="Watch">
+        <h3>Fender FA-135CE Concert</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/J48291000001000-00-264x264.jpg" alt="Phone">
+        <h3>Yamaha F335 Dreadnought</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/361503000377000-00-264x264.jpg" alt="Shoes">
+        <h3>Taylor 14ce Grand</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M20971000001000-00-264x264.jpg" alt="Watch">
+        <h3>Martin D-28 Standard</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/J03775000001000-00-264x264.jpg" alt="Phone">
+        <h3>Taylor 814ce V-Class Grand</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/K40811000000000-00-264x264.jpg" alt="Shoes">
+        <h3>Yamaha FG800J Solid Spruce</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/361506000001000-00-264x264.jpg" alt="Watch">
+        <h3>Taylor 214ce DLX Sunset</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/585086000000000-00-264x264.jpg" alt="Phone">
+        <h3>Washburn J40SCE Heritage</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L97181000002000-00-264x264.jpg" alt="Shoes">
+        <h3>Gibson J-45 Studio Walnut</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/361602000001000-00-264x264.jpg" alt="Watch">
+        <h3>Yamaha FG830 Dreadnought</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/H88286000001000-00-264x264.jpg" alt="Phone">
+        <h3>Yamaha 2025 F335</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/361610000001000-00-264x264.jpg" alt="Shoes">
+        <h3>Yamaha FS800J Acoustic</h3>
+        <p>$79.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L48142000001000-00-264x264.jpg" alt="Watch">
+        <h3>Guild F-2512E Deluxe</h3>
+        <p>$149.99</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L00114000001000-00-264x264.jpg" alt="Phone">
+        <h3>Yamaha FSX800C Small-</h3>
+        <p>$599.99</p>
+        <button>Buy Now</button>
+      </div>
+    </div>
+    <footer>
+      <br><br>
+      <hr><br>
+      <p align="left">Copyright by @kimLiheng</p>
+      <p align="left">Email: KimLiheng95@gmail.com</p>
+      <p align="left">Address Phnom Penh</p>
+    </footer>
+  </section>
+</body>
+</html>
