@@ -4,12 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-   <link rel="icon" href="../../assets/images/Heng.png">
-  <title>Guitar Store</title>
+  <link rel="icon" href="../../assets/images/Heng.png">
+  <title>HengShop — ហាងលក់ហ្គីតា និង សម្ភារៈតន្ត្រី</title>
   <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
-    <header>
+  <div class="workshop-strip">
+    <span><i class="pulse-dot"></i> ហាងលក់ហ្គីតា HengShop ភ្នំពេញ &bull; បង្កើតឆ្នាំ 2026</span>
+    <span class="strip-right">ត្រួតពិនិត្យកដៃ និង សំឡេងហ្គីតាគ្រប់ដើមមុនដាក់លក់</span>
+  </div>
+  <header>
     <a href="index.html" class="logo"><i class="fa-solid fa-guitar"></i> HengShop</a>
     <nav>
       <a href="index.html" class="active">ទំព័រដើម</a>
@@ -24,46 +28,311 @@
       </div>
     </nav>
     <div class="header-actions">
-      <div class="cart-badge" title="Cart"><i class="fa-solid fa-cart-shopping"></i> <span class="cart-count">0</span></div>
+      <div class="cart-badge" title="បើកកន្ត្រក"><i class="fa-solid fa-cart-shopping"></i> <span class="cart-count">0</span></div>
       <button class="menu-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
     </div>
   </header>
+
   <section class="Guitar-header">
     <div class="Guitar-text">
-      <h1 style="font-family: Khmer OS Siemreap;">ហាងលក់ហ្គីតាមានគុណភាពខ្ពស់និង ទំនើប</h1>
-      <p style="font-family: Khmer OS Siemreap;">
-        កសាងទំនុកចិត្តជាមួយអតិថិជន និងលក់លិតផលរបស់អ្នកបានលឿនជាងមុនជាមួយនឹងហាងដ៍ស្រស់ស្អាត
+      <div class="hero-eyebrow">ហ្គីតាគុណភាពខ្ពស់ &bull; កម្ពុជា</div>
+      <h1>សំឡេងពិរោះ រចនាបថពិតប្រាកដ</h1>
+      <div class="kinetic-line">
+        <span>ស័ក្តិសមសម្រាប់</span>
+        <span class="word-rotator" aria-live="polite">
+          <span>ការប្រគំតន្ត្រី</span>
+          <span>ការហ្វឹកហាត់</span>
+          <span>ស្ទូឌីយោ</span>
+          <span>ឆាកតន្ត្រី</span>
+        </span>
+        <span>ចាប់ពីអក្សរភ្លេងដំបូង។</span>
+      </div>
+      <p class="hero-desc">
+        ហ្គីតាស្ត្រាំ ហ្គីតាអគ្គិសនី និងគ្រឿងបន្ថែមទាំងអស់នៅ HengShop ត្រូវបានត្រួតពិនិត្យកម្រិតខ្សែ ហ្វ្រេត និងសំឡេងយ៉ាងយកចិត្តទុកដាក់មុនពេលដល់ដៃអ្នក។
       </p>
-      <a href="products.html" class="hero-cta">ស្វែងរកហ្គីតា <i class="fa-solid fa-arrow-right"></i></a>
+      <div class="hero-actions">
+        <a href="products.html" class="hero-cta"><span>ស្វែងរកហ្គីតា</span> <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="hero-secondary"><i class="fa-regular fa-compass"></i> អំពីហាងយើង</a>
+      </div>
+
+      <div class="strings-widget" title="ប៉ះ ឬ ចុចលើខ្សែហ្គីតាដើម្បីស្តាប់សំឡេង!">
+        <div class="strings-header">
+          <span>សាកល្បងខ្សែហ្គីតា &bull; Standard Tuning (E A D G B e)</span>
+          <strong>ចុចលើខ្សែ</strong>
+        </div>
+        <div class="guitar-strings">
+          <div class="g-string" style="--thickness: 1px;"></div>
+          <div class="g-string" style="--thickness: 1.3px;"></div>
+          <div class="g-string" style="--thickness: 1.6px;"></div>
+          <div class="g-string" style="--thickness: 2px;"></div>
+          <div class="g-string" style="--thickness: 2.5px;"></div>
+          <div class="g-string" style="--thickness: 3px;"></div>
+        </div>
+      </div>
     </div>
+
     <div class="Guitar-image">
-      <img src="https://www.mi.edu/wp-content/uploads/2018/12/Guitar-History-How-the-Guitar-has-Evolved.jpg"
-           alt="Seller">
+      <div class="hero-frame">
+        <img src="https://www.mi.edu/wp-content/uploads/2018/12/Guitar-History-How-the-Guitar-has-Evolved.jpg" alt="ហ្គីតាគុណភាពខ្ពស់">
+      </div>
+      <div class="hero-float-note">
+        <i class="fa-solid fa-sliders"></i>
+        <div>
+          <strong>ត្រួតពិនិត្យសំឡេងរួចរាល់</strong>
+          <span>ធានាគុណភាពកដៃ និង ខ្សែទន់ស្រួលចុច</span>
+        </div>
+      </div>
     </div>
   </section>
+
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>Martin 000-X2E</span><span class="sep">&diams;</span>
+        <span>PRS Silver Sky</span><span class="sep">&diams;</span>
+        <span>Taylor Grand Auditorium</span><span class="sep">&diams;</span>
+        <span>Fender FA-135CE</span><span class="sep">&diams;</span>
+        <span>Epiphone SG</span><span class="sep">&diams;</span>
+        <span>Washburn Heritage</span><span class="sep">&diams;</span>
+        <span>Ernie Ball Strings</span><span class="sep">&diams;</span>
+      </div>
+      <div class="marquee-group">
+        <span>Martin 000-X2E</span><span class="sep">&diams;</span>
+        <span>PRS Silver Sky</span><span class="sep">&diams;</span>
+        <span>Taylor Grand Auditorium</span><span class="sep">&diams;</span>
+        <span>Fender FA-135CE</span><span class="sep">&diams;</span>
+        <span>Epiphone SG</span><span class="sep">&diams;</span>
+        <span>Washburn Heritage</span><span class="sep">&diams;</span>
+        <span>Ernie Ball Strings</span><span class="sep">&diams;</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="studio-stats">
+    <div class="stat-item">
+      <div class="stat-num" data-count="500" data-suffix="+">0+</div>
+      <div class="stat-label">
+        <strong>ហ្គីតាបានលក់ និង សម្រួលសំឡេង</strong>
+        <span>រួចរាល់សម្រាប់ការលេងភ្លាមៗ</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-count="15" data-suffix="+">0+</div>
+      <div class="stat-label">
+        <strong>ម៉ាកល្បីៗលំដាប់ពិភពលោក</strong>
+        <span>Martin, Fender, PRS, Taylor ជាដើម</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-count="100" data-suffix="%">0%</div>
+      <div class="stat-label">
+        <strong>ត្រួតពិនិត្យដោយអ្នកជំនាញ</strong>
+        <span>ពិនិត្យកដៃ ហ្វ្រេត និង ប្រព័ន្ធភ្លើង</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="category-section">
+    <div class="section-kicker">ជ្រើសរើសតាមប្រភេទ</div>
+    <h2 class="section-heading">ប្រភេទហ្គីតា និង សម្ភារៈ</h2>
+    <p class="section-sub">មិនថាអ្នកទើបចាប់ផ្តើមលេងដំបូង ឬ លេងលើឆាកតន្ត្រី យើងមានហ្គីតាដែលស័ក្តិសមនឹងសំឡេងរបស់អ្នក។</p>
+    <div class="category-grid">
+      <a href="strump.html" class="category-card">
+        <div>
+          <div class="cat-top">
+            <span class="cat-icon"><i class="fa-solid fa-guitar"></i></span>
+            <span class="cat-count">18+ ម៉ូត</span>
+          </div>
+          <h3>ហ្គីតាស្ត្រាំ (Acoustic)</h3>
+          <p>តួឈើធម្មជាតិសំឡេងកក់ក្តៅ សម្រាប់លេងច្រៀងកម្សាន្ត និង Fingerstyle។</p>
+        </div>
+        <span class="cat-link">មើលហ្គីតាស្ត្រាំ <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="electric.html" class="category-card">
+        <div>
+          <div class="cat-top">
+            <span class="cat-icon"><i class="fa-solid fa-bolt"></i></span>
+            <span class="cat-count">18+ ម៉ូត</span>
+          </div>
+          <h3>ហ្គីតាអគ្គិសនី</h3>
+          <p>សំឡេងច្បាស់ និង ខ្លាំងសម្រាប់តន្ត្រី Rock, Blues, ក្រុមភ្លេង និង Studio។</p>
+        </div>
+        <span class="cat-link">មើលហ្គីតាអគ្គិសនី <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="accessories.html" class="category-card">
+        <div>
+          <div class="cat-top">
+            <span class="cat-icon"><i class="fa-solid fa-music"></i></span>
+            <span class="cat-count">30+ មុខ</span>
+          </div>
+          <h3>ខ្សែហ្គីតា និង កាប៉ូ</h3>
+          <p>ខ្សែហ្គីតាគុណភាពខ្ពស់ កាប៉ូ ភីក និង គ្រឿងបន្ថែមចាំបាច់គ្រប់ប្រភេទ។</p>
+        </div>
+        <span class="cat-link">មើលសម្ភារៈ <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="products.html" class="category-card">
+        <div>
+          <div class="cat-top">
+            <span class="cat-icon"><i class="fa-solid fa-layer-group"></i></span>
+            <span class="cat-count">ទំនិញទាំងអស់</span>
+          </div>
+          <h3>មើលកាតាឡុកពេញ</h3>
+          <p>ស្វែងរកហ្គីតា និង សម្ភារៈតន្ត្រីទាំងអស់នៅក្នុងហាង HengShop ភ្នំពេញ។</p>
+        </div>
+        <span class="cat-link">មើលទាំងអស់ <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </section>
+
   <section class="products">
-    <h2 style="font-family: Khmer OS Moul Light;">ទំនិញលក់ដាច់ប្រចាំហាង</h2>
+    <h2>ទំនិញលក់ដាច់ប្រចាំហាង</h2>
+    <p class="section-sub">ជម្រើសហ្គីតា និង សម្ភារៈពេញនិយមបំផុតសម្រាប់អ្នកលេងភ្លេងថ្មីថ្មោង និង អ្នកជំនាញ។</p>
     <div class="product-grid">
       <div class="Guitar">
-        <img src="https://musicland.co.uk/cdn/shop/files/VE100MH__3_1024x1024_5d06dbf8-834a-434a-986b-b47f43625071.webp?v=1737204560">
-        <h3 style="font-family: Khmer OS Siemreap;">ហ្គីតាស្ត្រាំ</h3>
-        <p>$79.99</p>
-        <button style="font-family: Khmer OS Siemreap;">ទិញឥឡូវនេះ</button>
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M12032000001000-00-600x600.jpg" alt="Martin Special 000-X2E">
+        <h3>Martin Special 000-X2E</h3>
+        <p>$549.00</p>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
       </div>
       <div class="Guitar">
-        <img src="https://media.guitarcenter.com/is/image/MMGS7/M11732000001000-00-600x600.jpg">
-        <h3 style="font-family: Khmer OS Siemreap;">ហ្គីតាអគ្គីសនី</h3>
-        <p>$149.99</p>
-        <button style="font-family: Khmer OS Siemreap;">ទិញឥឡូវនេះ</button>
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L18249000011000-00-264x264.jpg" alt="PRS John Mayer Silver Sky">
+        <h3>PRS John Mayer Silver Sky</h3>
+        <p>$849.00</p>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
       </div>
       <div class="Guitar">
-        <img src="https://media.guitarcenter.com/is/image/MMGS7/L73402000002001-00-600x600.jpg">
-        <h3 style="font-family: Khmer OS Siemreap;">សម្ភារៈហ្គីតា</h3>
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M21019000001000-00-600x600.jpg" alt="Taylor 114ce Grand Auditorium">
+        <h3>Taylor 114ce Grand Auditorium</h3>
+        <p>$799.00</p>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/519417000085000-00-225x225.jpg" alt="Epiphone SG Classic">
+        <h3>Epiphone SG Classic</h3>
+        <p>$429.00</p>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L44601000001000-00-600x600.jpg" alt="Fender FA-135CE Concert">
+        <h3>Fender FA-135CE Concert</h3>
+        <p>$219.99</p>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/M15190000002000-00-264x264.jpg" alt="Squier Sonic Stratocaster">
+        <h3>Squier Sonic Stratocaster</h3>
+        <p>$199.99</p>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L84957000001000-00-264x264.jpg" alt="Washburn J40SCE Heritage">
+        <h3>Washburn J40SCE Heritage</h3>
         <p>$599.99</p>
-        <button style="font-family: Khmer OS Siemreap;">ទិញឥឡូវនេះ</button>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="Guitar">
+        <img src="https://media.guitarcenter.com/is/image/MMGS7/L56933000001000-00-264x264.jpg" alt="Ernie Ball Axis Capo">
+        <h3>Ernie Ball Axis Capo</h3>
+        <p>$24.99</p>
+        <button>ទិញឥឡូវនេះ <i class="fa-solid fa-plus"></i></button>
       </div>
     </div>
   </section>
+
+  <section class="craft-section">
+    <div class="section-kicker" style="color: var(--brass);">ស្តង់ដារហាងហ្គីតា</div>
+    <h2 class="section-heading">ការត្រួតពិនិត្យ ៤ ដំណាក់កាលមុនដាក់លក់</h2>
+    <p class="section-sub">ហ្គីតាល្អមិនគួរធ្វើឲ្យឈឺម្រាមដៃពេលចុចឡើយ។ ហ្គីតាគ្រប់ដើមត្រូវឆ្លងកាត់ការសម្រួលពីជាងជំនាញរបស់យើង។</p>
+    <div class="craft-grid">
+      <div class="craft-step">
+        <span class="craft-num">ដំណាក់កាល 01</span>
+        <h3>ពិនិត្យកដៃហ្គីតា (Truss Rod)</h3>
+        <p>វាស់កម្រិតត្រង់របស់កដៃហ្គីតា ដើម្បីឲ្យសំឡេងចេញច្បាស់ល្អ គ្មានសំឡេងរំខាន។</p>
+      </div>
+      <div class="craft-step">
+        <span class="craft-num">ដំណាក់កាល 02</span>
+        <h3>សម្រួលកម្ពស់ខ្សែ (Action)</h3>
+        <p>បន្ទាបកម្ពស់ខ្សែឲ្យទន់ស្រួលចុច ជាពិសេសសម្រាប់អ្នកទើបហាត់លេងដំបូង។</p>
+      </div>
+      <div class="craft-step">
+        <span class="craft-num">ដំណាក់កាល 03</span>
+        <h3>ខាត់គែមហ្វ្រេត (Fret Polish)</h3>
+        <p>ខាត់គែមហ្វ្រេតឲ្យរលោង មិនមុតដៃ ងាយស្រួលផ្លាស់ប្តូរអក្សរភ្លេងលឿន។</p>
+      </div>
+      <div class="craft-step">
+        <span class="craft-num">ដំណាក់កាល 04</span>
+        <h3>សាកប្រព័ន្ធភ្លើង និង សំឡេង</h3>
+        <p>សាក Pickup, Equalizer និង ដោត Amp ពិនិត្យសំឡេងជាក់ស្តែងមុនប្រគល់ជូនអតិថិជន។</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews-section">
+    <div class="section-kicker">មតិអតិថិជន</div>
+    <h2 class="section-heading">ទំនុកចិត្តពីអ្នកលេងភ្លេងនៅភ្នំពេញ</h2>
+    <p class="section-sub">បទពិសោធន៍ពិតពីសិស្ស និស្សិត និងក្រុមតន្ត្រី ដែលបានទិញហ្គីតាពីហាង HengShop។</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div>
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">"ខ្សែហ្គីតា Fender ដែលទិញនៅទីនេះត្រូវបានសម្រួលឲ្យទាបស្រាប់ ងាយស្រួលចុច Barre Chord ខ្លាំងណាស់។"</p>
+        </div>
+        <div class="review-author">
+          <div>
+            <strong>សុខា តារា</strong>
+            <span>អ្នកលេងហ្គីតាស្ត្រាំ &bull; ភ្នំពេញ</span>
+          </div>
+          <i class="fa-solid fa-quote-right" style="color: var(--border-strong);"></i>
+        </div>
+      </div>
+      <div class="review-card">
+        <div>
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">"បានទិញ Squier Strat និង ខ្សែ Ernie Ball មួយឈុត។ ការណែនាំស្មោះត្រង់ តម្លៃសមរម្យ និងសេវាកម្មរួសរាយ។"</p>
+        </div>
+        <div class="review-author">
+          <div>
+            <strong>វណ្ណៈ រិទ្ធ</strong>
+            <span>អ្នកលេងភ្លេងក្រុម &bull; ទួលគោក</span>
+          </div>
+          <i class="fa-solid fa-quote-right" style="color: var(--border-strong);"></i>
+        </div>
+      </div>
+      <div class="review-card">
+        <div>
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">"ទិញហ្គីតាដំបូងនៅទីនេះសម្រាប់លេងកម្មវិធីសាលា។ ខាងហាងជួយលៃសំឡេង និងប្រាប់ពីរបៀបប្រើកាប៉ូយ៉ាងច្បាស់។"</p>
+        </div>
+        <div class="review-author">
+          <div>
+            <strong>ចន្ថា មុនី</strong>
+            <span>និស្សិត SETEC &bull; ហ្គីតាស្ត្រាំ</span>
+          </div>
+          <i class="fa-solid fa-quote-right" style="color: var(--border-strong);"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="cta-banner-inner">
+      <div class="cta-banner-text">
+        <h2>មិនទាន់ដឹងថាគួរជ្រើសរើសហ្គីតាម៉ូតណាមែនទេ?</h2>
+        <p>ទាក់ទងមកយើងតាម Telegram ឬ ចូលមើលទំព័រទំនាក់ទំនងដើម្បីទទួលបានការប្រឹក្សាដោយឥតគិតថ្លៃតាមកម្រិតថវិការបស់អ្នក។</p>
+      </div>
+      <div class="cta-banner-actions">
+        <a href="products.html" class="hero-cta"><span>មើលហ្គីតាទាំងអស់</span> <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="hero-secondary"><i class="fa-regular fa-paper-plane"></i> ទំនាក់ទំនងហាង</a>
+      </div>
+    </div>
+  </section>
+
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
