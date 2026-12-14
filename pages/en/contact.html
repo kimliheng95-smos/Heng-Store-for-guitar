@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="icon" href="../../assets/images/Heng.png">
-  <title>Guitar Store</title>
+  <title>Contact &amp; Workshop — HengShop Guitar Store</title>
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="stylesheet" href="../../assets/css/contact.css">
 </head>
@@ -29,44 +29,127 @@
       </div>
     </nav>
     <div class="header-actions">
-      <div class="cart-badge" title="Cart"><i class="fa-solid fa-cart-shopping"></i> <span class="cart-count">0</span></div>
+      <div class="cart-badge" title="Open Cart"><i class="fa-solid fa-cart-shopping"></i> <span class="cart-count">0</span></div>
       <button class="menu-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
     </div>
   </header>
+
   <main class="contact-page">
-    <div class="contact-container">
-        <div class="logo-section">
-            <img src="../../assets/images/SETEC LOGO PNG.png" alt="School Logo" class="school-logo">
+    <div class="contact-hero">
+      <div class="contact-hero-text">
+        <div class="hero-eyebrow">Studio &amp; Maker Profile</div>
+        <h1>Get in Touch with HengShop</h1>
+        <p>Questions about choosing your first guitar, string setup, or this SETEC Institute web project? Reach out directly or scan any QR code below.</p>
+      </div>
+      <div class="contact-status-pill">
+        <span class="dot"></span>
+        <span>Open Daily &bull; 9:00 AM – 8:00 PM</span>
+      </div>
+    </div>
+
+    <div class="contact-layout">
+      <!-- Left Column: Maker & Project Profile -->
+      <section class="maker-card">
+        <div class="maker-top-bar">
+          <img src="../../assets/images/SETEC LOGO PNG.png" alt="SETEC Institute Logo" class="school-logo">
+          <span class="maker-batch-tag">SX11 &bull; Year 1</span>
         </div>
-        <img src="../../assets/images/Heng7.jpg" width="200px" class="Mypic">
-        <hr class="divider">
-        <div class="project-info">
-            <h1 class="project-title">PROJECT: HENGSHOP (Guitar WEBSITE)</h1>
+
+        <div class="maker-profile">
+          <img src="../../assets/images/Heng7.jpg" alt="Kim Liheng" class="Mypic">
+          <div class="maker-identity">
+            <h2>Kim Liheng</h2>
+            <div class="role">Founder &amp; Web Developer</div>
+            <div class="project-sub">Project: HengShop Guitar Website</div>
+          </div>
         </div>
-            <table class="details-table">
-            <tr>
-                <td><strong>Deverloped By:</strong></td>
-                <td>Kim Liheng</td>
-            </tr>
-            <tr>
-                <td><strong>Class / Generation:</strong></td>
-                <td>SX11 / Year1</td>
-            </tr>
-            <tr>
-                <td><strong>Teached By:</strong></td>
-                <td>Ry Visan</td>
-            </tr>
-        </table>
-        <div class="contact-footer">
-            <a href="mailto:kimliheng95@gmail.com" class="contact-btn">Get In Touch</a>
+
+        <div class="info-list">
+          <div class="info-row">
+            <span class="info-row-left"><i class="fa-solid fa-chalkboard-user"></i> Instructor</span>
+            <span class="info-row-val">Ry Visan</span>
+          </div>
+          <div class="info-row">
+            <span class="info-row-left"><i class="fa-solid fa-graduation-cap"></i> Class / Generation</span>
+            <span class="info-row-val">SX11 / Year 1</span>
+          </div>
+          <div class="info-row">
+            <span class="info-row-left"><i class="fa-solid fa-envelope"></i> Email</span>
+            <span class="info-row-val">kimliheng95@gmail.com</span>
+          </div>
+          <div class="info-row">
+            <span class="info-row-left"><i class="fa-solid fa-location-dot"></i> Location</span>
+            <span class="info-row-val">Phnom Penh, Cambodia</span>
+          </div>
         </div>
-        </div><br>
-        <div class="Icon">
-          <div class="qr-card"><img src="../../assets/images/icons/Facebook.jpg" alt="Facebook"></div>
-          <div class="qr-card"><img src="../../assets/images/icons/Instagram.jpg" alt="Instagram"></div>
-          <div class="qr-card"><img src="../../assets/images/icons/TelegramQr.jpg" alt="Telegram"></div>
+
+        <div class="maker-actions">
+          <a href="mailto:kimliheng95@gmail.com" class="contact-btn"><i class="fa-regular fa-paper-plane"></i> Send Email</a>
+          <button type="button" class="copy-email-btn" data-email="kimliheng95@gmail.com"><i class="fa-regular fa-copy"></i> Copy Email</button>
         </div>
+      </section>
+
+      <!-- Right Column: Message Form + Social QRs -->
+      <div class="contact-side">
+        <section class="inquiry-card">
+          <h3>Send a Quick Message</h3>
+          <p>Tell us what guitar you are looking for or ask for a setup check.</p>
+          <form class="inquiry-form">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="en-name">Your Name</label>
+                <input id="en-name" name="name" type="text" placeholder="e.g. Sokha" required>
+              </div>
+              <div class="form-field">
+                <label for="en-contact">Email or Telegram</label>
+                <input id="en-contact" name="contact" type="text" placeholder="@username or email" required>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="en-topic">Topic</label>
+              <select id="en-topic" name="topic">
+                <option>Guitar Recommendation</option>
+                <option>Order &amp; Delivery Inquiry</option>
+                <option>String Change &amp; Setup</option>
+                <option>General Feedback</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="en-msg">Message</label>
+              <textarea id="en-msg" name="message" placeholder="Write your question here..." required></textarea>
+            </div>
+            <button type="submit" class="submit-inquiry-btn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+        </section>
+
+        <section class="qr-section">
+          <div class="qr-section-head">
+            <h3>Connect via QR Code</h3>
+            <span>Click to enlarge</span>
+          </div>
+          <div class="qr-grid">
+            <div class="qr-card">
+              <img src="../../assets/images/icons/Facebook.jpg" alt="Facebook QR">
+              <span><i class="fa-brands fa-facebook"></i> Facebook</span>
+            </div>
+            <div class="qr-card">
+              <img src="../../assets/images/icons/Instagram.jpg" alt="Instagram QR">
+              <span><i class="fa-brands fa-instagram"></i> Instagram</span>
+            </div>
+            <div class="qr-card">
+              <img src="../../assets/images/icons/TelegramQr.jpg" alt="Telegram QR">
+              <span><i class="fa-brands fa-telegram"></i> Telegram</span>
+            </div>
+            <div class="qr-card">
+              <img src="../../assets/images/icons/Tiktok.jpg" alt="TikTok QR">
+              <span><i class="fa-brands fa-tiktok"></i> TikTok</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
   </main>
+
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
@@ -82,7 +165,7 @@
       </div>
       <div class="footer-links">
         <h4>Connect With Us</h4>
-        <a href="contact.html">About & Contact</a>
+        <a href="contact.html">About &amp; Contact</a>
         <div class="footer-social">
           <a href="contact.html" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
           <a href="contact.html" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
